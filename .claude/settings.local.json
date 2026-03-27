@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dbt run*)",
+      "Bash(dbt test*)",
+      "Bash(dbt build*)"
+    ]
+  }
+}

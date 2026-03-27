@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dbt run*)",
+      "Bash(dbt test*)",
+      "Bash(dbt build*)",
+      "Bash(dbt compile*)",
+      "Bash(dbt clean*)",
+      "Bash(dbt docs*)",
+      "Bash(dbt seed*)",
+      "Bash(dbt source*)",
+      "Bash(dbt ls*)"
+    ],
+    "deny": [
+      "Bash(rm*)",
+      "Bash(drop*)"
+    ]
+  }
+}
